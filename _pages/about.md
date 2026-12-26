@@ -63,13 +63,14 @@ Taeyoung Yun, **Inhyuck Song**, Woocheol Shin, Yujin Shin, Sungpil Woo, Sunhwan 
 **Inhyuck Song**, Jinkyoo Park, Esmeralda S Whitammer, Sanghyeok Choi  
 <span style="color:darkorchid">**NeurIPS 2026 PriGM Workshop**</span>
 
+# 💻 Experiences
+- *2023.12 - 2024.08*, Research Intern, System Intelligence Lab, KAIST
+- *2020.04 - 2021.10*, Airborne & Parachute Rigger, ROK Army Special Warfare School
+
 <!-- Optional sections. Uncomment, fill in, and add a matching entry to _data/navigation.yml
      (the anchor is the heading in lowercase with spaces as dashes, e.g. "/#-honors-and-awards").
 
 # ⭐ Selected Publications
-
-# 💻 Working Experiences
-- *YYYY.MM - YYYY.MM*, Role, Organization
 
 # 🎖 Honors and Awards
 - *YYYY.MM* Award name, Organization

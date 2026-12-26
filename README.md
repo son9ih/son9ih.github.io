@@ -6,7 +6,7 @@ Inhyuck Song의 개인 홈페이지입니다. [AcadHomepage](https://github.com/
 
 | 무엇을 | 어디서 |
 | --- | --- |
-| 본문 (소개, News, Educations, Publications) | `_pages/about.md` |
+| 본문 (소개, News, Educations, Publications, Experiences) | `_pages/about.md` |
 | 이름, 한 줄 소개, 이메일, GitHub / Google Scholar / LinkedIn 링크 | `_config.yml` 의 `author` 항목 |
 | 프로필 사진 | `images/profile.jpg` 파일 교체 |
 | 상단 메뉴 | `_data/navigation.yml` |
